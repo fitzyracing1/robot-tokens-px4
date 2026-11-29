@@ -11,11 +11,10 @@ BATTERY_STATUS fields; CI does not install PX4, pymavlink, or a simulator.
 ## Install
 
 ```bash
-pip install git+https://github.com/fitzyracing1/robot-tokens-px4.git@feat/initial
+pip install git+https://github.com/fitzyracing1/robot-tokens-px4
 ```
 
-Until the implementation PR is merged, install from the `feat/initial` branch
-as shown. Depends on [robot-tokens](https://github.com/fitzyracing1/robot-tokens).
+Depends on [robot-tokens](https://github.com/fitzyracing1/robot-tokens) from that repo's `main` branch.
 
 ## Usage
 
